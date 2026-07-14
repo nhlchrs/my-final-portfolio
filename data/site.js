@@ -389,22 +389,58 @@ export const pricing = [
 
 export const testimonial = [
     {
-        brief: "Excepteur sint occaecat cupidatat non proiden sunt in culpa qui officia deserunt mollit anim id est laebor um. Sed ut perspiciatis unde omnis iste natus error sit volup tatem gotiraz bole ami ke",
-        profileUrl: "/images/testimonial/author-img.jpg",
-        name: "Paul Harrison",
-        profession: "QuboHub",
+        brief: "My company leveraged Nihal as one of our lead developers on a search and indexing app. He was able to bring us from something that kinda worked to something that just worked. He worked with our development lead to build out the backend, middleware, and front end while also serving as a sounding board on the product architecture. Without Nihal, we would have given up on the project years ago.",
+        profileUrl: "/images/testimonial/avatars/robert-kite.jpg",
+        name: "Robert Kite",
+        profession: "President at RSK Group Consulting",
     },
     {
-        brief: "Excepteur sint occaecat cupidatat non proiden sunt in culpa qui officia deserunt mollit anim id est laebor um. Sed ut perspiciatis unde omnis iste natus error sit volup tatem gotiraz bole ami ke",
-        profileUrl: "/images/testimonial/author-img.jpg",
-        name: "Paul Harrison",
-        profession: "QuboHub",
+        brief: "In a world where the claim is AI can do all your development, good developers know this is not true. A bot or even a sea of bots is only as good as the developer behind them. Nihal is one of those software engineers. Not merely a developer, he has a natural ability to work with you to ensure a complete and realizable objective can be established, to develop to that standard, and to ensure you get the product you need.",
+        profileUrl: "/images/testimonial/avatars/greg-hacke.jpg",
+        name: "Greg Hacke",
+        profession: "Vice President of Product Development at Haystak, LLC",
     },
     {
-        brief: "Excepteur sint occaecat cupidatat non proiden sunt in culpa qui officia deserunt mollit anim id est laebor um. Sed ut perspiciatis unde omnis iste natus error sit volup tatem gotiraz bole ami ke",
-        profileUrl: "/images/testimonial/author-img.jpg",
-        name: "Paul Harrison",
-        profession: "QuboHub",
+        brief: "Working with Nihal felt reassuring from the start. He anticipated issues, proposed sound solutions, and followed through with precision and ownership. What impressed me most was not just his strong full-stack expertise, but his ownership mindset. He never waited to be told what to do; he anticipated problems, proposed solutions, and followed through with precision.",
+        profileUrl: "/images/testimonial/avatars/pankaj-adhikari.jpg",
+        name: "Pankaj Adhikari",
+        profession: "Founder & CEO, Team of Keys",
+    },
+    {
+        brief: "I had the pleasure of working with Nihal, and I must say, he is an exceptional team player. He has been a tremendous help in solving various coding challenges, always approaching problems with a positive and supportive attitude. Nihal possesses extensive coding knowledge and is always willing to assist others, making him an invaluable asset to any team.",
+        profileUrl: "/images/testimonial/avatars/shivakar-sharma.jpg",
+        name: "Shivakar Sharma",
+        profession: "Senior Web Designer & Frontend Developer",
+    },
+    {
+        brief: "I had the opportunity to work with Nihal on multiple projects where I handled sales and he led the development as a Full Stack MERN developer. Nihal has an excellent ability to explain technical solutions to clients, making onboarding smooth and effective. He consistently delivered projects on time with great leadership and technical expertise.",
+        profileUrl: "/images/testimonial/avatars/jyoti-srivastava.jpg",
+        name: "Jyoti Srivastava",
+        profession: "Business Development Executive",
+    },
+    {
+        brief: "I had the pleasure of working with Nihal as an HR professional, and I highly recommend him for any MERN stack development role. Nihal possesses strong technical skills in MongoDB, Express, React, and Node.js and has an excellent understanding of building and deploying full-stack web applications. He is a quick learner, able to work independently and as part of a team, and consistently delivers high-quality work.",
+        profileUrl: "/images/testimonial/avatars/priyansha-raj.jpg",
+        name: "Priyansha Raj",
+        profession: "Talent Acquisition Specialist",
+    },
+    {
+        brief: "Nihal's creativity, combined with his software development experience and discipline, makes him an exceptional leader of a software development organization. He brings both technical strength and thoughtful leadership to every initiative.",
+        profileUrl: "/images/testimonial/avatars/prince-bhatt.jpg",
+        name: "Prince Bhatt",
+        profession: "AI-Assisted Developer",
+    },
+    {
+        brief: "We’ve joined our hands on several projects, and Nihal is one of the best people I had as a partner. I highly recommend his expertise to anyone looking for a software developer. He is one of the most profound people I have met, and his ability to tackle any problem is remarkable and paired with a warm smile.",
+        profileUrl: "/images/testimonial/avatars/faizur-rahman.jpg",
+        name: "Faizur Rahman",
+        profession: "Senior Full Stack Developer",
+    },
+    {
+        brief: "It’s great to work with Nihal, as he is very cooperative and takes initiative on his own. He has a knack for web development and it was a pleasure working with him. I wish him all the luck for his future endeavours.",
+        profileUrl: "/images/testimonial/avatars/jatin-singh.jpg",
+        name: "Jatin Singh",
+        profession: "Motion Designer",
     },
 ];
 

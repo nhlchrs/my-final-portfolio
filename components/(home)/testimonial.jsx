@@ -17,9 +17,9 @@ export default function Testimonial() {
                             <div className="position-relative">
                                 <div className="title">
                                     <span className="meta-text-color text-uppercase d-block mb-6">
-                                        Testimonials
+                                        Recommendations
                                     </span>
-                                    <h2 className="mb-20">What People Say</h2>
+                                    <h2 className="mb-20">What Colleagues & Clients Say</h2>
                                 </div>
                             </div>
                             <div className="testimonial-wrapper position-relative mt-40 pb-50">
