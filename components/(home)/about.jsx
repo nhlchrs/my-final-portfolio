@@ -74,8 +74,10 @@ export default function About() {
                                                 alt="about image 2"
                                             />
                                             <Link
-                                                href="/"
+                                                href="/Nihal_Chaurasia.pdf"
                                                 className="cv-download-link transition5"
+                                                target="_blank"
+                                                rel="noopener noreferrer"
                                             >
                                                 <Image
                                                     height={25}

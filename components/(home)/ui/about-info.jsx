@@ -1,14 +1,14 @@
 export default function AboutInfo() {
     const detailsLeft = [
         ["Name", "Nihal Chaurasia"],
-        ["Age", "28+ Years"],
-        ["Occupation", "Software Development Lead"],
+        ["Role", "Software Development Lead @ Brillio"],
+        ["Current Client", "McAfee – Payments Team"],
     ];
 
     const detailsRight = [
         ["Phone", "+91 8423864626"],
         ["Email", "chaurasia016@gmail.com"],
-        ["Nationality", "Indian"],
+        ["Focus", "Backend Engineering & Scalable Systems"],
     ];
 
     return (
@@ -18,15 +18,15 @@ export default function AboutInfo() {
                     <span className="meta-text-color text-uppercase d-block mb-2 mt--5">
                         About Me
                     </span>
-                    <h2 className="mb-20">I Build Modern Digital Experiences</h2>
+                    <h2 className="mb-20">I Build Scalable Backend Systems & Secure Digital Platforms</h2>
                 </div>
             </div>
 
             <p className="mb-20 about-intro">
-                I’m Nihal Chaurasia, a developer focused on creating polished digital experiences that blend thoughtful design, reliable performance, and practical functionality.
+                I’m Nihal Chaurasia, a Software Development Lead at Brillio currently working with McAfee as a Backend Engineer on the payments team. I focus on building secure, scalable, and high-performing systems that support critical business workflows.
             </p>
             <p className="mb-0">
-                I enjoy turning ideas into clean, scalable products that make a real impact for people and businesses.
+                I enjoy translating complex requirements into reliable software solutions with strong engineering discipline and measurable impact.
             </p>
 
             <div className="about-info-wrapper pt-30 pb-25 mt-30">
@@ -66,7 +66,7 @@ export default function AboutInfo() {
                         Nihal Chaurasia
                     </h6>
                     <span className="openS-font-family meta-text-color">
-                        Developer, Creator, Problem Solver
+                        Backend Engineering • Payments • Scalable Software
                     </span>
                 </div>
             </div>

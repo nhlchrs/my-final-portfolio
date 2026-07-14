@@ -51,10 +51,12 @@ export default function Header1() {
 
                                 <div className="header-btn pl-45">
                                     <Link
-                                        href="/"
+                                        href="/Nihal_Chaurasia.pdf"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
                                         className="white-text text-uppercase d-inline-block"
                                     >
-                                        Download Cv
+                                        Download CV
                                     </Link>
                                 </div>
 

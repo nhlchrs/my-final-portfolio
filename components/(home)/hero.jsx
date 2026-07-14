@@ -68,16 +68,16 @@ export default function Hero() {
                                     </span>
                                 </h1>
                                 <h2 className="text-capitalize white-text mb-45">
-                                    A Passionate
+                                    Building
                                     <span className="d-text d-block d-sm-inline-block">
                                         <TypeAnimation
                                             className="typer primary-color d-inline-block pl-2"
                                             sequence={[
-                                                "Full Stack Developer",
+                                                "Scalable Backend Systems",
                                                 1000,
-                                                "UI/UX Designer",
+                                                "Payment Platform Solutions",
                                                 1000,
-                                                "Creator",
+                                                "Secure Product Engineering",
                                                 1000,
                                             ]}
                                             wrapper="span"
