@@ -10,25 +10,25 @@ const social = [
         name: "Facebook",
         icon: "fab fa-facebook-f",
         color: "facebook-bg",
-        href: "#",
+        href: "https://www.facebook.com/nihal.chaurasia/",
     },
     {
-        name: "Twitter",
+        name: "X",
         icon: "fab fa-twitter",
         color: "twitter-bg",
-        href: "#",
+        href: "https://x.com/ChaurasiaNihal",
     },
     {
         name: "Linkedin",
         icon: "fab fa-linkedin-in",
         color: "linkedin-bg",
-        href: "#",
+        href: "https://www.linkedin.com/in/nihal-chaurasia/",
     },
     {
         name: "Instagram",
         icon: "fab fa-instagram",
         color: "instagram-bg",
-        href: "#",
+        href: "https://www.instagram.com/nhlchrs/",
     },
 ];
 

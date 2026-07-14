@@ -9,10 +9,10 @@ export default function SkillArea() {
             <div className="marquee-w mb-125">
                 <div className="marquee">
                     <span className="pl-4">
-                        Senior Website Developer from New York *
+                        Senior Website Developer from India *
                     </span>
                     <span className="pl-4">
-                        Senior Website Developer from New York *
+                        Senior Website Developer from India *
                     </span>
                 </div>
                 <div className="marquee marquee2 pb-1">
@@ -34,10 +34,7 @@ export default function SkillArea() {
                                 </span>
                                 <h2 className="mb-25">Growing Over Times</h2>
                                 <p>
-                                    Sed ut perspiciatis unde omnis iste natus
-                                    Sed ut perspiciatis unde omnis iste natus
-                                    kobita tumi sopno charini hoye khbor nio na
-                                    sit voluptatem accusantium dolore.
+                                    I continue to grow through hands-on work in backend engineering, cloud operations, payments, and modern product delivery. My skill set spans full-stack development, secure systems, CI/CD, and emerging AI-enabled workflows.
                                 </p>
                             </div>
                         </div>

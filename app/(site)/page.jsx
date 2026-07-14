@@ -5,11 +5,11 @@ import About from "@/components/(home)/about";
 import PortfolioArea from "@/components/(home)/portfolio-area";
 import FunFact from "@/components/(home)/fun-fact";
 import AwardArea from "@/components/(home)/award-area";
-import Experience from "@/components/(home)/experience";
+// import Experience from "@/components/(home)/experience";
 import Education from "@/components/(home)/education";
 import SkillArea from "@/components/(home)/skill-area";
 import ServiceArea from "@/components/(home)/service-area";
-import Pricing from "@/components/(home)/pricing";
+// import Pricing from "@/components/(home)/pricing";
 import Testimonial from "@/components/(home)/testimonial";
 import Branding from "@/components/(home)/branding";
 // import BlogArea from "@/components/(home)/blog-area";
@@ -26,11 +26,11 @@ export default function Home() {
             <PortfolioArea />
             <FunFact />
             <AwardArea />
-            <Experience />
+            {/* <Experience /> */}
             <Education />
             <SkillArea />
             <ServiceArea />
-            <Pricing />
+            {/* <Pricing /> */}
             <Testimonial />
             <Branding />
             <Contact />

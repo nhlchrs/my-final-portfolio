@@ -6,22 +6,22 @@ const social = [
     {
         icon: "fab fa-facebook-f",
         color: "facebook-bg",
-        link: "/",
+        link: "https://www.facebook.com/nihal.chaurasia/",
     },
     {
         icon: "fab fa-twitter",
         color: "twitter-bg",
-        link: "/",
+        link: "https://x.com/ChaurasiaNihal",
     },
     {
         icon: "fab fa-linkedin-in",
         color: "linkedin-bg",
-        link: "/",
+        link: "https://www.linkedin.com/in/nihal-chaurasia/",
     },
     {
         icon: "fab fa-instagram",
         color: "instagram-bg",
-        link: "/",
+        link: "https://www.instagram.com/nhlchrs/",
     },
 ];
 

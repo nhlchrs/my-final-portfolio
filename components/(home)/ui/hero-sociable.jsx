@@ -3,19 +3,19 @@ import { Link } from "react-scroll";
 const socialLink = [
     {
         icon: "fab fa-facebook-f",
-        link: "/",
+        link: "https://www.facebook.com/nihal.chaurasia/",
     },
     {
         icon: "fab fa-twitter",
-        link: "/",
+        link: "https://x.com/ChaurasiaNihal",
     },
     {
         icon: "fab fa-linkedin-in",
-        link: "/",
+        link: "https://www.linkedin.com/in/nihal-chaurasia/",
     },
     {
-        icon: "fab fa-youtube",
-        link: "/",
+        icon: "fab fa-instagram",
+        link: "https://www.instagram.com/nhlchrs/",
     },
 ];
 

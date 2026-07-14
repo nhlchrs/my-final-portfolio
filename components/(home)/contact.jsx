@@ -8,22 +8,22 @@ const contact = [
     {
         icon: "fas fa-map-marker-alt",
         title: "Location",
-        text: "20 Bordeshi, London, Usa",
+        text: "Noida, India",
     },
     {
         icon: "fas fa-phone-alt",
         title: "Phone",
-        text: "+123 456 7890",
+        text: "+91 8423864626",
     },
     {
         icon: "fas fa-envelope",
         title: "Email",
-        text: "hello@qubohub.com",
+        text: "chaurasia016@gmail.com",
     },
 ];
 
 export default function Contact() {
-    const position = [22.4031265, 91.8641075];
+    const position = [28.55790, 77.376412];
 
     // Create custom icon
     const customIcon = new Icon({
@@ -52,7 +52,7 @@ export default function Contact() {
                                 <span className="meta-text-color text-uppercase d-block mb-6">
                                     Contact Me
                                 </span>
-                                <h2>Let’s Start A New Project</h2>
+                                <h2>Let’s Build Something Impactful</h2>
                             </div>
                         </div>
                     </div>

@@ -14,9 +14,9 @@ export default function ServiceArea() {
                         <div className="col-xl-12 col-lg-12  col-md-12  col-sm-12 col-12">
                             <div className="title text-center">
                                 <span className="meta-text-color text-uppercase d-block mb-6">
-                                    Service
+                                    Services
                                 </span>
-                                <h2 className="text-white">What I offer</h2>
+                                <h2 className="text-white">What I Do</h2>
                             </div>
                         </div>
                     </div>

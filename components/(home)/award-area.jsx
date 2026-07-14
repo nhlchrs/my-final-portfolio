@@ -17,7 +17,7 @@ export default function AwardArea() {
                 </div>
                 <div className="award-wrapper mt-70">
                     {/* award info line start */}
-                    {awardInfo?.slice(0, 3).map((item, i) => (
+                    {awardInfo?.slice(0, 4).map((item, i) => (
                         <AwardAreaLine
                             key={i}
                             data={item}

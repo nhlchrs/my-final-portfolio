@@ -139,33 +139,42 @@ export const experience = [
 ];
 
 export const awardInfo = [
+   {
+        logoUrl: "/images/award/award-logo3.png",
+        title: "Silver Star Award",
+        year: 2026,
+        association: "Brillio",
+        location: "Gurugram, India",
+        description:
+            "Recognized for leadership, delivery excellence, and contribution to client-focused engineering success.",
+    },
     {
         logoUrl: "/images/award/award-logo1.png",
-        title: "Stripe",
-        year: 2022,
-        association: "Developer Association",
-        location: "New York, Usa",
+        title: "Stripe Certified Professional Developer",
+        year: 2025,
+        association: "Stripe",
+        location: "Remote",
         description:
-            "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium dolore.",
+            "Certified for building secure payment architectures, subscription flows, and transaction integrations.",
     },
     {
         logoUrl: "/images/award/award-logo2.png",
-        title: "Developer of the Year",
-        year: 2021,
-        association: "Dev Internatioal",
-        location: "London, England",
+        title: "Collared Diamond Award",
+        year: 2022,
+        association: "Delimp Technology",
+        location: "Noida, India",
         description:
-            "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium dolore.",
+            "Recognized for excellence in delivery and strong contribution to high-impact engineering work.",
     },
     {
         logoUrl: "/images/award/award-logo3.png",
-        title: "Fastest Coder",
-        year: 2019,
-        association: "Amazing Programmer",
-        location: "Dhaka, Bangladesh",
+        title: "Mountain Mover Award",
+        year: 2021,
+        association: "Delimp Technology",
+        location: "Noida, India",
         description:
-            "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium dolore.",
-    },
+            "Awarded for going beyond expectations and driving impactful results in fast-paced delivery environments.",
+    }
 ];
 
 export const experience2 = [
@@ -207,90 +216,90 @@ export const experience2 = [
 export const education = [
     {
         icon: "flaticon-graduation-cap",
-        title: "Masters in Computer Science",
-        location: "New York University",
+        title: "Bachelor of Computer Application (BCA)",
+        location: "Lovely Professional University (LPU), Punjab, India",
         date: {
-            start: 2012,
-            end: 2016,
+            start: "2017",
+            end: "2020",
         },
         description:
-            "Ludantium totam rem aperia meaque ipsa quae ab illo inven tore veritatis et quasi architecto beatae vitae.",
+            "Completed undergraduate studies in computer applications with a strong foundation in software development and technology.",
     },
     {
         icon: "flaticon-graduation-cap",
-        title: "Bachelor in Computer Engineering",
-        location: "Dhaka University",
+        title: "Senior Secondary (Class XII)",
+        location: "JJSIC Baharpur Ballia, Uttar Pradesh, India",
         date: {
-            start: 2008,
-            end: 2011,
+            start: "2015",
+            end: "2017",
         },
         description:
-            "Ludantium totam rem aperia meaque ipsa quae ab illo inven tore veritatis et quasi architecto beatae vitae.",
+            "Completed higher secondary education with a focus on academic growth and preparation for higher studies.",
     },
     {
         icon: "flaticon-graduation-cap",
-        title: "Diploma in Graphic Design",
-        location: "ChattoGram College",
+        title: "Matriculation (Class X)",
+        location: "St. Xavier's High School, Ledhupur Varanasi, Uttar Pradesh, India",
         date: {
-            start: 2006,
-            end: 2008,
+            start: "2013",
+            end: "2015",
         },
         description:
-            "Ludantium totam rem aperia meaque ipsa quae ab illo inven tore veritatis et quasi architecto beatae vitae.",
+            "Completed secondary school education with consistent academic performance.",
     },
 ];
 
 export const skills = [
     {
-        title: "Web Development",
-        percentage: 80,
-    },
-    {
-        title: "Hardware Development",
-        percentage: 95,
-    },
-    {
-        title: "Software Development",
+        title: "AWS",
         percentage: 90,
     },
     {
-        title: "System Application",
+        title: "Rancher",
+        percentage: 80,
+    },
+    {
+        title: "Harness CI/CD",
+        percentage: 85,
+    },
+    {
+        title: "MERN Stack",
+        percentage: 95,
+    },
+    {
+        title: "Claude AI / AI Tools",
         percentage: 75,
     },
     {
-        title: "Project management",
-        percentage: 60,
-    },
-    {
-        title: "Data Administration",
-        percentage: 85,
+        title: "Backend Engineering",
+        percentage: 92,
     },
 ];
 
 export const service = [
     {
         iconUrl: "/images/icon/ser-icon1.png",
-        title: "Web Development",
+        title: "Backend Engineering",
         description:
-            "Ludantium totam rem aperia meaququae ab tatis et quasi architecto beatae vit dunt ut labore et dolore magna aliqua.",
+            "Design and build secure, scalable backend systems for payments, platform services, and enterprise applications.",
     },
     {
         iconUrl: "/images/icon/ser-icon2.png",
-        title: "Software Development",
+        title: "Cloud & DevOps",
         description:
-            "Ludantium totam rem aperia meaququae ab tatis et quasi architecto beatae vit dunt ut labore et dolore magna aliqua.",
+            "Deploy and manage reliable solutions using AWS, CI/CD pipelines, containerization, and monitoring tools.",
     },
     {
         iconUrl: "/images/icon/ser-icon3.png",
-        title: "System Development",
+        title: "MERN Stack Development",
         description:
-            "Ludantium totam rem aperia meaququae ab tatis et quasi architecto beatae vit dunt ut labore et dolore magna aliqua.",
+            "Develop responsive web applications and product features using React, Node.js, Express, and MongoDB.",
     },
     {
         iconUrl: "/images/icon/ser-icon4.png",
-        title: "Security Analysis",
+        title: "System Architecture & Delivery",
         description:
-            "Ludantium totam rem aperia meaququae ab tatis et quasi architecto beatae vit dunt ut labore et dolore magna aliqua.",
+            "Lead technical delivery, modernize legacy flows, and build high-performance solutions with strong engineering discipline.",
     },
 ];
 
