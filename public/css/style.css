@@ -700,6 +700,51 @@ span#main {
   border-top: 1px solid var(--main-border);
   border-bottom: 1px solid var(--main-border);
 }
+.about-intro {
+  font-size: 18px;
+  line-height: 1.8;
+  color: var(--body-color);
+}
+.about-info {
+  display: grid;
+  gap: 8px;
+}
+.about-detail-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+.about-detail-item:last-child {
+  border-bottom: 0;
+}
+.about-detail-label {
+  min-width: 95px;
+  color: var(--heading-color);
+  font-weight: 600;
+}
+.about-detail-value {
+  flex: 1;
+  color: var(--body-color);
+  text-align: right;
+}
+.about-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  border: 1px solid var(--main-border);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.03);
+}
+.about-footer-content-right h6 {
+  letter-spacing: 0.12em;
+  font-size: 15px;
+}
+.about-footer-content-right span {
+  display: block;
+}
 .about-icon {
   right: 3%;
   top: 5%;

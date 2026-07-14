@@ -1,78 +1,68 @@
-import Image from "next/image";
-
 export default function AboutInfo() {
+    const detailsLeft = [
+        ["Name", "Nihal Chaurasia"],
+        ["Age", "28+ Years"],
+        ["Occupation", "Software Development Lead"],
+    ];
+
+    const detailsRight = [
+        ["Phone", "+91 8423864626"],
+        ["Email", "chaurasia016@gmail.com"],
+        ["Nationality", "Indian"],
+    ];
+
     return (
         <div className="about-content position-relative mb-50">
             <div className="position-relative">
-                <div className="title">
-                    <span className="meta-text-color text-uppercase d-block mb-1 mt--5">
+                <div className="title mb-20">
+                    <span className="meta-text-color text-uppercase d-block mb-2 mt--5">
                         About Me
                     </span>
-                    <h2 className="mb-30">I Build Modern Digital Experiences</h2>
+                    <h2 className="mb-20">I Build Modern Digital Experiences</h2>
                 </div>
             </div>
-            <p className="mb-25">
-                I’m Nihal Chaurasia, a developer focused on creating polished web experiences that blend thoughtful design, smooth performance, and practical functionality.
+
+            <p className="mb-20 about-intro">
+                I’m Nihal Chaurasia, a developer focused on creating polished digital experiences that blend thoughtful design, reliable performance, and practical functionality.
             </p>
-            <p>I enjoy turning ideas into clean, scalable products that make a real impact.</p>
-            <div className="about-info-wrapper pt-25 pb-20 mt-25">
-                <div className="row">
-                    <div className="col-xl-6 col-lg-12 col-md-6 col-sm-12 col-12">
-                        <ul className="about-info">
-                            <li className="d-inline-block pr-50">
-                                <p className="jostMedium-font-family mb-6">
-                                    Name
-                                </p>
-                                <p className="jostMedium-font-family mb-6">
-                                    Age
-                                </p>
-                                <p className="jostMedium-font-family mb-6">
-                                    Occupation
-                                </p>
-                            </li>
+            <p className="mb-0">
+                I enjoy turning ideas into clean, scalable products that make a real impact for people and businesses.
+            </p>
 
-                            <li className="d-inline-block">
-                                <p className="mb-6">Nihal Chaurasia</p>
-                                <p className="mb-6">28+ Years</p>
-                                <p className="mb-6">Full Stack Developer</p>
-                            </li>
+            <div className="about-info-wrapper pt-30 pb-25 mt-30">
+                <div className="row g-4">
+                    <div className="col-12 col-lg-6">
+                        <ul className="about-info list-unstyled mb-0">
+                            {detailsLeft.map(([label, value]) => (
+                                <li key={label} className="about-detail-item">
+                                    <span className="about-detail-label jostMedium-font-family">
+                                        {label}
+                                    </span>
+                                    <span className="about-detail-value">{value}</span>
+                                </li>
+                            ))}
                         </ul>
                     </div>
 
-                    <div className="col-xl-6 col-lg-12 col-md-6 col-sm-12 col-12">
-                        <ul className="about-info">
-                            <li className="d-inline-block pr-50">
-                                <p className="jostMedium-font-family mb-6">
-                                    Phone
-                                </p>
-                                <p className="jostMedium-font-family mb-6">
-                                    Email
-                                </p>
-                                <p className="jostMedium-font-family mb-6">
-                                    Nationality
-                                </p>
-                            </li>
-
-                            <li className="d-inline-block">
-                                <p className="mb-6">+91 8423864626</p>
-                                <p className="mb-6">chaurasia016@gmail.com</p>
-                                <p className="mb-6">Indian</p>
-                            </li>
+                    <div className="col-12 col-lg-6">
+                        <ul className="about-info list-unstyled mb-0">
+                            {detailsRight.map(([label, value]) => (
+                                <li key={label} className="about-detail-item">
+                                    <span className="about-detail-label jostMedium-font-family">
+                                        {label}
+                                    </span>
+                                    <span className="about-detail-value">{value}</span>
+                                </li>
+                            ))}
                         </ul>
                     </div>
                 </div>
             </div>
-            <div className="about-footer-content d-sm-flex align-items-center mt-lg-2 mt-sm-4 mt-3">
-                <div className="signature pt-12 pr-45">
-                    <Image
-                        height={99}
-                        width={178}
-                        src="/images/about/signature.png"
-                        alt="signature"
-                    />
-                </div>
-                <div className="about-footer-content-right mt-20 text-left">
-                    <h6 className="d-xl-inline-block text-uppercase pr5 mb-0">
+
+            <div className="about-footer-content d-flex flex-wrap align-items-center justify-content-between mt-30">
+               
+                <div className="about-footer-content-right text-left">
+                    <h6 className="d-inline-block text-uppercase mb-1 me-2">
                         Nihal Chaurasia
                     </h6>
                     <span className="openS-font-family meta-text-color">

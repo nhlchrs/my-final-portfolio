@@ -86,7 +86,7 @@ export default function Hero() {
                                         />
                                     </span>
                                 </h2>
-                                <Link
+                                {/* <Link
                                     href="/"
                                     className="btn position-relative over-hidden theme-bg text-uppercase transition5 mr-3"
                                 >
@@ -97,7 +97,7 @@ export default function Hero() {
                                     className="btn position-relative over-hidden bg-transparent main-border text-uppercase transition5"
                                 >
                                     View Work
-                                </Link>
+                                </Link> */}
                             </div>
                         </div>
                     </div>

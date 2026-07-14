@@ -59,7 +59,7 @@ export const experience = [
                 Years of <br /> Experience
             </>
         ),
-        x: 12,
+        x: '7+',
     },
     {
         title: (
@@ -68,7 +68,7 @@ export const experience = [
                 Clients
             </>
         ),
-        x: "2K",
+        x: "20+",
     },
     {
         title: (
@@ -77,7 +77,7 @@ export const experience = [
                 Completed
             </>
         ),
-        x: "4K",
+        x: "100+",
     },
     {
         title: (
@@ -93,7 +93,7 @@ export const experience = [
 export const awardInfo = [
     {
         logoUrl: "/images/award/award-logo1.png",
-        title: "Best Developer",
+        title: "Stripe",
         year: 2022,
         association: "Developer Association",
         location: "New York, Usa",
