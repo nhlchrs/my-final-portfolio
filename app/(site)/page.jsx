@@ -1,6 +1,6 @@
 import Hero from "@/components/(home)/hero";
 import Header1 from "@/components/header/header-1";
-import IntroFeature from "@/components/(home)/intro-feature";
+// import IntroFeature from "@/components/(home)/intro-feature";
 import About from "@/components/(home)/about";
 import PortfolioArea from "@/components/(home)/portfolio-area";
 import FunFact from "@/components/(home)/fun-fact";
@@ -21,7 +21,7 @@ export default function Home() {
         <>
             <Header1 />
             <Hero />
-            <IntroFeature />
+            {/* <IntroFeature /> */}
             <About />
             <PortfolioArea />
             <FunFact />
