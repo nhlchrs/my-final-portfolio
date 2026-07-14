@@ -1,14 +1,14 @@
 export default function AboutInfo() {
     const detailsLeft = [
         ["Name", "Nihal Chaurasia"],
-        ["Role", "Software Development Lead @ Brillio"],
-        ["Current Client", "McAfee – Payments Team"],
+        ["Role", "Senior Software Development Lead"],
+        ["Current", "Brillio • McAfee Payments Team"],
     ];
 
     const detailsRight = [
         ["Phone", "+91 8423864626"],
         ["Email", "chaurasia016@gmail.com"],
-        ["Focus", "Backend Engineering & Scalable Systems"],
+        ["Focus", "Backend Engineering • Cloud • Payments"],
     ];
 
     return (
@@ -18,12 +18,12 @@ export default function AboutInfo() {
                     <span className="meta-text-color text-uppercase d-block mb-2 mt--5">
                         About Me
                     </span>
-                    <h2 className="mb-20">I Build Scalable Backend Systems & Secure Digital Platforms</h2>
+                    <h2 className="mb-20">I Build Secure, Scalable Software for Modern Enterprises</h2>
                 </div>
             </div>
 
             <p className="mb-20 about-intro">
-                I’m Nihal Chaurasia, a Software Development Lead at Brillio currently working with McAfee as a Backend Engineer on the payments team. I focus on building secure, scalable, and high-performing systems that support critical business workflows.
+                I’m Nihal Chaurasia, a Senior Software Development Lead with experience building enterprise-grade web and backend solutions across payments, cloud, and product engineering. I currently work with Brillio and McAfee on high-scale payment systems, while my earlier experience includes full-stack development and platform delivery for fast-moving digital products.
             </p>
             <p className="mb-0">
                 I enjoy translating complex requirements into reliable software solutions with strong engineering discipline and measurable impact.
@@ -66,7 +66,7 @@ export default function AboutInfo() {
                         Nihal Chaurasia
                     </h6>
                     <span className="openS-font-family meta-text-color">
-                        Backend Engineering • Payments • Scalable Software
+                        Backend Engineering • Payments • Enterprise Software
                     </span>
                 </div>
             </div>

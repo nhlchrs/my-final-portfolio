@@ -3,21 +3,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { useSelector } from "react-redux";
 
-const tags = [
-    {
-        name: "Web Design",
-        path: "/",
-    },
-    {
-        name: "Social Media",
-        path: "/",
-    },
-    {
-        name: "Product",
-        path: "/",
-    },
-];
-
 const social = [
     {
         icon: "fab fa-facebook-f",
@@ -86,40 +71,20 @@ export default function PortfolioLineModal() {
                                 <div className="col-xl-7 col-lg-7 col-md-12 col-sm-12 col-12">
                                     <div className="content-wrapper">
                                         <h2 className="modal-title">
-                                            QuboHub Custom CMS
+                                            {portfolioInfo?.title || "Project Details"}
                                         </h2>
                                         <p>
-                                            Duis aute irure dolor in
-                                            reprehenderit in voluptate velit
-                                            esse cillum dolore eu fugiat nulla
-                                            pariatur. Lorem ipsum dolor sit
-                                            amet, consectetur adipisicing elit,
-                                            sed do eiusmod tempor incididunt ut
-                                            labore et dolore magna aliqua. Ut
-                                            enim ad minim veniam, quis nostrud
-                                            exercitation ullamco laboris nisi ut
-                                            aliquip ex ea commodo consequat.
-                                            Excepteur sint occaecat cupidatat
-                                            non proident, sunt in culpa qui
-                                            officia deserunt mollit anim id est
-                                            laborum.
+                                            {portfolioInfo?.fullDescription || "Project details will appear here."}
                                         </p>
-                                        <p>
-                                            Lorem ipsum dolor sit amet
-                                            consectetur adipisicing elit.
-                                            Dignissimos laudantium fuga
-                                            molestiae, aut eius minus
-                                            reprehenderit.
-                                        </p>
-                                        <p className="mb-0">
-                                            Duis aute irure dolor in
-                                            reprehenderit in voluptate velit
-                                            esse cillum dolore eu fugiat nulla
-                                            pariatur. Excepteur sint occaecat
-                                            cupidatat non proident, sunt in
-                                            culpa qui officia deserunt mollit
-                                            anim id est laborum.
-                                        </p>
+                                        {portfolioInfo?.highlights?.length ? (
+                                            <ul className="mb-20 pl-4">
+                                                {portfolioInfo.highlights.map((item) => (
+                                                    <li key={item} className="mb-2">
+                                                        {item}
+                                                    </li>
+                                                ))}
+                                            </ul>
+                                        ) : null}
                                     </div>
                                 </div>
                                 {/* /col */}
@@ -129,39 +94,39 @@ export default function PortfolioLineModal() {
                                             <li>
                                                 Project Type :
                                                 <span className="pl-2 openS-font-family">
-                                                    {portfolioInfo?.title}
+                                                    {portfolioInfo?.task || "Product Engineering"}
                                                 </span>
                                             </li>
                                             <li>
-                                                Clien :
+                                                Client :
                                                 <span className="pl-2 openS-font-family">
-                                                    Juwel Khan
+                                                    {portfolioInfo?.client || "Personal Project"}
                                                 </span>
                                             </li>
                                             <li>
                                                 Duration :
                                                 <span className="pl-2 openS-font-family">
-                                                    2 Weeks
+                                                    {portfolioInfo?.duration || "Ongoing"}
                                                 </span>
                                             </li>
                                             <li>
-                                                Task :
+                                                Focus :
                                                 <span className="pl-2 openS-font-family">
-                                                    UI/UX, Frontend
+                                                    {portfolioInfo?.description || "Software Delivery"}
                                                 </span>
                                             </li>
                                             <li>
-                                                Budget :
+                                                Stack :
                                                 <span className="pl-2 openS-font-family">
-                                                    $2000
+                                                    {portfolioInfo?.tags?.join(", ") || "Modern Tech Stack"}
                                                 </span>
                                             </li>
                                         </ul>
                                         <Link
-                                            href="/"
+                                            href={portfolioInfo?.link || "/"}
                                             className="btn position-relative over-hidden text-white theme-bg theme-border2 text-uppercase mt-20 pt-2 pb-2"
                                         >
-                                            View Live
+                                            View Project
                                         </Link>
                                     </div>
                                 </div>
@@ -176,17 +141,14 @@ export default function PortfolioLineModal() {
                                             </h6>
                                             <ul className="tag-list">
                                                 {/* tags start */}
-                                                {tags.map((item, i) => (
+                                                {portfolioInfo?.tags?.map((item, i) => (
                                                     <li
                                                         key={i}
                                                         className="d-inline-block pr-10"
                                                     >
-                                                        <Link
-                                                            className="d-block"
-                                                            href={item.path}
-                                                        >
-                                                            {item.name}
-                                                        </Link>
+                                                        <span className="d-block">
+                                                            {item}
+                                                        </span>
                                                     </li>
                                                 ))}
                                                 {/* tags end */}

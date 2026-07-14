@@ -19,15 +19,12 @@ export default function FunFact() {
                                         Fun Facts
                                     </span>
                                     <h2 className="mb-30 text-white">
-                                        I Develop System that Works
+                                        I Build Reliable Software for High-Impact Products
                                     </h2>
                                 </div>
                             </div>
                             <p>
-                                Sed ut perspiciatis unde omnis iste natus kobita
-                                tumi sopno charini hoye khbor nio na sit volup
-                                sundori toma amar tumi nili mar tatem
-                                accusantium dolore.
+                                I design and deliver secure, scalable software solutions across payments, cloud platforms, and enterprise products. My work spans backend engineering, system architecture, and modern delivery practices that support critical business operations.
                             </p>
                         </div>
                     </div>

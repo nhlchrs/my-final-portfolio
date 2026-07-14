@@ -12,7 +12,7 @@ import ServiceArea from "@/components/(home)/service-area";
 import Pricing from "@/components/(home)/pricing";
 import Testimonial from "@/components/(home)/testimonial";
 import Branding from "@/components/(home)/branding";
-import BlogArea from "@/components/(home)/blog-area";
+// import BlogArea from "@/components/(home)/blog-area";
 import Footer from "@/components/footer/footer";
 import Contact from "@/components/(home)/contact";
 
@@ -34,7 +34,7 @@ export default function Home() {
             <Testimonial />
             <Branding />
             <Contact />
-            <BlogArea />
+            {/* <BlogArea /> */}
             <Footer />
         </>
     );

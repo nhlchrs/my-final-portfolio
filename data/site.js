@@ -27,26 +27,74 @@ export const introFeature = [
 
 export const portfolioArea = [
     {
-        title: "Web Design",
-        description: "Software Design for QuboHub",
+        title: "McAfee Payments Platform",
+        description: "Enterprise payment platform engineering for secure checkout and cart migration.",
+        fullDescription:
+            "Architected and optimized McAfee's payment processing platform by migrating legacy cart flows into a unified microservices setup. Delivered secure backend services with Node.js, AWS, CI/CD, monitoring, and Databricks integrations for high-volume transactions.",
+        client: "McAfee / Brillio",
+        duration: "2023 – Present",
+        task: "Backend Engineering • Payments • Cloud Operations",
+        tags: ["Node.js", "AWS", "Microservices", "Payments", "CI/CD"],
+        highlights: [
+            "Migrated legacy cart flows into a unified platform",
+            "Built secure payment services for high-volume traffic",
+            "Managed AWS deployment, monitoring, and release automation",
+        ],
+        link: "/",
         imgUrl: "/images/portfolio/port-img1.jpg",
         imgLargeUrl: "/images/portfolio/port-img1-large.jpg",
     },
     {
-        title: "Development",
-        description: "Website Development for ABC Corporation",
+        title: "RSK Group – Haystack App",
+        description: "Built a collaborative document and content platform with Google Drive-like workflows.",
+        fullDescription:
+            "Developed a scalable shared workspace experience for RSK Group with secure file access, collaboration flows, and content organization that felt familiar and intuitive for end users.",
+        client: "RSK Group",
+        duration: "2022 – 2023",
+        task: "Full Stack Development • Collaboration Platform",
+        tags: ["React", "Node.js", "MongoDB", "Collaboration"],
+        highlights: [
+            "Delivered a Google Drive-style sharing experience",
+            "Focused on usability, organization, and content collaboration",
+            "Built a responsive workspace experience for business teams",
+        ],
+        link: "/",
         imgUrl: "/images/portfolio/port-img2.jpg",
         imgLargeUrl: "/images/portfolio/port-img2-large.jpg",
     },
     {
-        title: "Branding",
-        description: "Branding for Easy Computers",
+        title: "SideHustl",
+        description: "Developed a freelancer marketplace inspired by Upwork for hiring and collaboration.",
+        fullDescription:
+            "Created a talent marketplace experience that connected clients and freelancers with project discovery, profile-based onboarding, and seamless engagement workflows.",
+        client: "SideHustl",
+        duration: "2021 – 2022",
+        task: "Product Engineering • Marketplace UX",
+        tags: ["React", "Socket.io", "Stripe", "Realtime"],
+        highlights: [
+            "Designed a marketplace experience for client-freelancer engagement",
+            "Integrated payments and secure transaction flows",
+            "Created real-time collaboration capabilities",
+        ],
+        link: "/",
         imgUrl: "/images/portfolio/port-img3.jpg",
         imgLargeUrl: "/images/portfolio/port-img3-large.jpg",
     },
     {
-        title: "Photography",
-        description: "Security Analysis for QuboHub",
+        title: "BoldPortable",
+        description: "Created a GPS-based inventory and asset tracking solution for field operations.",
+        fullDescription:
+            "Built a location-aware inventory management system that helped track assets and operations based on GPS data, making field workflows more transparent and efficient.",
+        client: "BoldPortable",
+        duration: "2020 – 2021",
+        task: "Inventory Systems • GPS Tracking",
+        tags: ["GPS", "Inventory", "Tracking", "Web App"],
+        highlights: [
+            "Implemented GPS-aware inventory tracking",
+            "Improved visibility for field-based operations",
+            "Delivered a practical workflow solution for asset management",
+        ],
+        link: "/",
         imgUrl: "/images/portfolio/port-img4.jpg",
         imgLargeUrl: "/images/portfolio/port-img4-large.jpg",
     },
@@ -68,7 +116,7 @@ export const experience = [
                 Clients
             </>
         ),
-        x: "20+",
+        x: '20+',
     },
     {
         title: (
@@ -77,7 +125,7 @@ export const experience = [
                 Completed
             </>
         ),
-        x: "100+",
+        x: '100+',
     },
     {
         title: (
@@ -86,7 +134,7 @@ export const experience = [
                 Products
             </>
         ),
-        x: 30,
+        x: '30+',
     },
 ];
 

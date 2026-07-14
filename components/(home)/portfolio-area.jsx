@@ -2,6 +2,7 @@ import { portfolioArea } from "@/data/site";
 import PortfolioLine from "./ui/portfolio-line";
 import PortfolioMarquee from "./ui/portfolio-marquee";
 import PortfolioLineModal from "./ui/portfolio-line-modal";
+import WorkPlaces from "./ui/work-places";
 
 export default function PortfolioArea() {
     return (
@@ -17,7 +18,7 @@ export default function PortfolioArea() {
                                 <span className="meta-text-color text-uppercase d-block mb-6">
                                     Portfolio
                                 </span>
-                                <h2>My Recent Works</h2>
+                                <h2>My Recent Work & Experience</h2>
                             </div>
                         </div>
                     </div>
@@ -30,6 +31,9 @@ export default function PortfolioArea() {
                         ))}
                         {/* portfolio line end */}
                     </div>
+
+                    <WorkPlaces />
+
                     {/* portfolio line modal start */}
                     <PortfolioLineModal />
                     {/* portfolio line modal end */}
