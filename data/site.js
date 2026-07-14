@@ -297,7 +297,7 @@ export const service = [
     },
     {
         iconUrl: "/images/icon/ser-icon4.png",
-        title: "System Architecture & Delivery",
+        title: "System Architecture Delivery",
         description:
             "Lead technical delivery, modernize legacy flows, and build high-performance solutions with strong engineering discipline.",
     },
