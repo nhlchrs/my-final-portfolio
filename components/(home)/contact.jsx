@@ -118,8 +118,8 @@ export default function Contact() {
                                         icon={customIcon}
                                     >
                                         <Popup>
-                                            Dhuppul Road, Chittagong <br />
-                                            Bangladesh
+                                            Sector-49<br />
+                                            India
                                         </Popup>
                                     </Marker>
                                 </MapContainer>
