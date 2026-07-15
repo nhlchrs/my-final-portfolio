@@ -31,14 +31,9 @@ export default function Header1() {
                             <div className="col-xl-2 col-lg-2 col-md-3 col-sm-4 col-5">
                                 <div className="logo mt-50 mb-50 transition5">
                                     <Link className="header-logo" href="/">
-                                        <Image
-                                            height={36}
-                                            width={160}
-                                            src="/images/logo/logo.png"
-                                            alt="Nihal Chaurasia"
-                                            className="h-100 w-auto"
-                                            priority
-                                        />
+                                        <span className="fw-bold text-uppercase theme-color" style={{ fontSize: "18px", letterSpacing: "0.12em" }}>
+                                            Nihal Chaurasia
+                                        </span>
                                     </Link>
                                 </div>
                             </div>
