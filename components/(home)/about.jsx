@@ -44,8 +44,9 @@ export default function About() {
                                                     height="0"
                                                     width="0"
                                                     sizes="100vw"
+                                                    style={{maxWidth :"450px"}}
                                                     className="border-radius10 position-relative z-index11 h-100 w-100"
-                                                    src="/images/about/about-img.jpg"
+                                                    src="/images/about/about-img.png"
                                                     alt="about image 1"
                                                 />
                                             </Tilt>

@@ -1120,6 +1120,8 @@ span#main {
 }
 .blog-modal-img img {
   border-radius: 30px;
+    max-height: 300px;
+
 }
 /* modal */
 .modal-dialog {

@@ -835,6 +835,7 @@
   }
   .blog-modal-img img {
     border-radius: 12px;
+    max-height: 300px;
   }
   .marquee span {
     font-size: 60px;

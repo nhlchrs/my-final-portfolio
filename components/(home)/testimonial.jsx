@@ -62,7 +62,7 @@ export default function Testimonial() {
                                     width="0"
                                     sizes="100vw"
                                     className="border-radius10 h-100 w-100"
-                                    src="/images/testimonial/testimonials-img.jpg"
+                                    src="/images/testimonial/testimonials-img.png"
                                     alt="author image "
                                 />
                             </div>

@@ -41,7 +41,7 @@ export default function Education() {
                                 height={648}
                                 width={479}
                                 className="border-radius10 h-100 w-100"
-                                src="/images/education/education-img.jpg"
+                                src="/images/education/education-img.png"
                                 alt="education image"
                             />
                         </div>
